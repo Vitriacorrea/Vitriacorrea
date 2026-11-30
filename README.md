@@ -19,6 +19,7 @@ Graduanda em Análise e Desenvolvimento de Sistemas, com experiência em supervi
 | --- | --- | --- |
 | [UNILEADS](https://github.com/Vitriacorrea/UNILEADS) | Case de sistema integrado de gestão educacional, CRM, automação e inteligência de dados. Documentação e demonstrações sintéticas. | JavaScript, Apps Script, BI, engenharia de requisitos |
 | [Cofrinho POO](https://github.com/Vitriacorrea/CofrinhoPOO) | Simulação acadêmica de operações com moedas. | Java, programação orientada a objetos |
+| [Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia) | Widget criativo de mensagens diárias com filtros e favoritos, incorporável ao Notion. | HTML, CSS, JavaScript, localStorage |
 | Rede Raízes do Nordeste | Projeto integrador acadêmico com atuação em qualidade de software. Documentação em preparação. | QA, trabalho em equipe |
 
 ## Áreas de interesse
