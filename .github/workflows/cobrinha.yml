@@ -1,0 +1,52 @@
+name: Cobrinha rosa
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cobrinha.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cobrinha
+  cancel-in-progress: false
+
+jobs:
+  animacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Gerar a animação nos temas claro e escuro
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/rosa.svg?palette=github-light&color_snake=#db156f&color_dots=#faedf3,#ffcfe2,#ffa2c8,#ed679f,#a32261
+            dist/rosa-dark.svg?palette=github-dark&color_snake=#ffb9dd&color_dots=#302330,#672846,#aa396e,#df5798,#ff83ba
+
+      - name: Publicar apenas os dois SVGs na branch cobrinha
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/rosa.svg && test -s dist/rosa-dark.svg
+          gh auth setup-git
+          git init -q -b cobrinha publicacao
+          cd publicacao
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code --heads origin cobrinha >/dev/null; then
+            git fetch -q --depth=1 origin cobrinha
+            git checkout -q -B cobrinha FETCH_HEAD
+          fi
+          cp ../dist/rosa.svg ../dist/rosa-dark.svg .
+          git add rosa.svg rosa-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm "Atualiza o calendário de contribuições"
+          git push origin HEAD:refs/heads/cobrinha
