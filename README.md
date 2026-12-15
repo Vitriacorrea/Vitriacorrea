@@ -1,42 +1,81 @@
-# Oi, eu sou a Vitória Flach Corrêa!
+# Vitória Flach Corrêa
 
-Estudo Análise e Desenvolvimento de Sistemas na UNINTER e trabalho na supervisão de operações acadêmicas e comerciais.
+**Qualidade de Software (QA) | Engenharia de Software | Automação de Processos**
 
-Meu interesse por tecnologia nasceu de situações do dia a dia. Quando um cadastro aparece duas vezes ou um atendimento fica parado na fila, gosto de investigar onde o processo falhou e como testar uma solução.
+Florianópolis – SC, Brasil · Tecnologia em Análise e Desenvolvimento de Sistemas – UNINTER, 5º semestre
 
-## [Raízes do Nordeste](https://github.com/Vitriacorrea/raizes-do-nordeste-qa)
+Sou estudante de ADS e atuo na supervisão de operações acadêmicas e comerciais. Meu interesse por tecnologia parte de problemas reais: investigar por que um processo falhou, entender suas regras de negócio e construir soluções que possam ser testadas e acompanhadas.
 
-**Se o pagamento falhar e o cliente tentar de novo, o estoque será descontado duas vezes?**
+Desenvolvo projetos com foco em qualidade de software, automação de fluxos, confiabilidade e organização de indicadores. Busco oportunidades de estágio ou nível júnior em QA e Engenharia de Software.
 
-No [Raízes do Nordeste](https://github.com/Vitriacorrea/raizes-do-nordeste-qa), explorei essa pergunta em um checkout simulado para uma rede fictícia de franquias. O [registro do teste](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/CT-04.json) mostra duas falhas e uma única confirmação. Ao repetir a transação, o estoque continua em quatro unidades.
+## Projeto em destaque — Raízes do Nordeste
 
-Na execução de 15/12/2026, a suíte de **Playwright e JavaScript** passou nas 13 verificações locais, incluindo cinco canais de atendimento, quatro larguras de tela, resgate de pontos e revogação de consentimento.
+**[Raízes do Nordeste — QA de checkout multicanal](https://github.com/Vitriacorrea/raizes-do-nordeste-qa)**
 
-[**Experimentar o checkout**](https://vitriacorrea.github.io/raizes-do-nordeste-qa/) · [Matriz de testes](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/docs/cenarios.md) · [Automação](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/tests/checkout.cjs) · [Resultados](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/regressao.json)
+Se um pagamento falhar e o cliente tentar novamente, como evitar uma cobrança duplicada ou uma segunda baixa de estoque?
+
+Neste projeto multidisciplinar de Qualidade de Software, validei um checkout simulado para uma rede fictícia de franquias, com cinco canais de atendimento: APP, TOTEM, BALCÃO, PICKUP e WEB.
+
+| Domínio | Escopo das validações |
+| --- | --- |
+| Checkout e estoque | Cinco canais, estoque por unidade, conflitos de disponibilidade e sazonalidade simulada |
+| Pagamento | Aprovação, recusa, falha HTTP 504 simulada, recuperação e repetição idempotente |
+| Fidelidade | Adesão opcional, compra sem fidelidade e resgate de pontos |
+| Privacidade e LGPD | Consentimento independente e revogação de autorização para campanhas |
+| Interface | Responsividade e acesso às ações de pagamento |
+| Automação e rastreabilidade | Playwright, JavaScript, matriz de testes, logs e evidências |
+
+### Resultados documentados
+
+- **07/12/2026:** 13/13 verificações aprovadas no laboratório, com Playwright, Chromium e Python.
+- **15/12/2026:** 13/13 verificações aprovadas na regressão local com Playwright, JavaScript e Edge, acompanhadas de documentação e capturas do protótipo.
+- **Idempotência (CT-04):** duas falhas simuladas de pagamento, uma única confirmação e repetição com a mesma chave, sem nova cobrança simulada nem segunda baixa de estoque.
+
+O projeto utiliza dados sintéticos, protótipo local e pagamento simulado. Os resultados se limitam aos cenários executados; não demonstram cobertura integral de código, integração com pagamentos reais, desempenho sob carga ou conformidade plena com a LGPD.
+
+### Explore o projeto
+
+- [Demonstração interativa](https://vitriacorrea.github.io/raizes-do-nordeste-qa/)
+- [Matriz de testes e rastreabilidade](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/docs/cenarios.md)
+- [Código de automação com Playwright](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/tests/checkout.cjs)
+- [Resultado da execução de 07/12](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/resultado-testes.json) · [Regressão de 15/12](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/regressao.json)
+- [Log do cenário de idempotência CT-04](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/CT-04.json) · [Evidências e capturas](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/tree/main/evidencias/2026-12-15)
 
 ## Outros projetos
 
-**[UNILEADS](https://github.com/Vitriacorrea/UNILEADS)** · JavaScript, Google Apps Script e Google Sheets
+### [UNILEADS](https://github.com/Vitriacorrea/UNILEADS) — Automação e gestão educacional
 
-Organização de filas de atendimento e indicadores de gestão educacional. O [estudo de caso](https://github.com/Vitriacorrea/UNILEADS/blob/main/docs/case-portfolio.md) apresenta exemplos com dados sintéticos.
+Solução para organização de filas de atendimento e indicadores de gestão educacional. Explora regras de negócio, validação de dados e rastreabilidade de informações. O material de portfólio utiliza dados sintéticos, sem disponibilizar o código institucional de produção.
 
-**[Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia)** · HTML, CSS e JavaScript
+**Tecnologias:** JavaScript · Google Apps Script · Google Sheets
 
-Uma mensagem por dia, com filtros por tema e favoritos salvos no navegador. A [cartinha](https://vitriacorrea.github.io/cartinha-do-dia/) também pode ser incorporada ao Notion.
+[Estudo de caso e decisões técnicas](https://github.com/Vitriacorrea/UNILEADS/blob/main/docs/case-portfolio.md)
 
-**[Cofrinho POO](https://github.com/Vitriacorrea/CofrinhoPOO)** · Java e orientação a objetos
+### [Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia) — Desenvolvimento web
 
-Simulação de depósitos e retiradas em real, dólar e euro, com cálculo do saldo convertido em reais.
+Aplicação de mensagens diárias com filtros por tema, favoritos persistidos no navegador e possibilidade de incorporação ao Notion. Explora desenvolvimento front-end, manipulação do DOM e armazenamento local.
 
-## Ferramentas e interesses
+**Tecnologias:** HTML · CSS · JavaScript
 
-- **Qualidade de software** · Playwright, testes funcionais e de regressão, rastreabilidade e análise de logs.
-- **Desenvolvimento** · JavaScript, Python, Java, HTML, CSS, Git e GitHub.
-- **Processos e dados** · Google Apps Script, Google Sheets, validação de dados e visualização de indicadores.
+[Experimentar aplicação](https://vitriacorrea.github.io/cartinha-do-dia/)
 
-## Minhas contribuições
+### [Cofrinho POO](https://github.com/Vitriacorrea/CofrinhoPOO) — Programação orientada a objetos
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vitriacorrea/Vitriacorrea/cobrinha/rosa-dark.svg">
-  <img width="100%" alt="Cobrinha rosa percorrendo meu calendário de contribuições no GitHub" src="https://raw.githubusercontent.com/Vitriacorrea/Vitriacorrea/cobrinha/rosa.svg">
-</picture>
+Projeto acadêmico em Java para simulação de depósitos e retiradas em real, dólar e euro, com cálculo de saldo convertido em reais. Aplica orientação a objetos à modelagem de regras de negócio.
+
+**Tecnologias:** Java · POO
+
+## Competências e ferramentas
+
+| Frente de atuação | Conhecimentos e ferramentas |
+| --- | --- |
+| Qualidade de Software | Playwright, testes funcionais e de regressão, privacidade/LGPD, rastreabilidade e análise de logs |
+| Desenvolvimento | JavaScript, Python, Java, HTML e CSS |
+| Versionamento | Git e GitHub |
+| Processos e dados | Google Apps Script, Google Sheets, validação de dados e indicadores |
+
+## Contato
+
+Tenho interesse em contribuir com projetos que valorizem qualidade, confiabilidade e melhoria contínua. Estou aberta a oportunidades profissionais, colaboração e troca de experiências técnicas.
+
+[Explore meus repositórios](https://github.com/Vitriacorrea?tab=repositories)
