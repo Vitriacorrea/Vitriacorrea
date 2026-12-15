@@ -1,38 +1,31 @@
 # Olá, eu sou Vitória Flach Corrêa 👋
 
-**Desenvolvimento de software · Automação de processos · Análise de dados**
+**Qualidade de software · Automação de processos · Análise de dados**
 
-Graduanda em Análise e Desenvolvimento de Sistemas, com experiência em supervisão de operações acadêmicas e comerciais. Meu interesse é aplicar tecnologia a problemas reais, criando soluções organizadas, eficientes e intuitivas.
+Sou graduanda em Análise e Desenvolvimento de Sistemas na UNINTER e trabalho na supervisão de operações acadêmicas e comerciais. Meu interesse por tecnologia vem de problemas que encontro no dia a dia, como identificar registros duplicados, organizar filas de atendimento e conferir se uma mudança resolveu o problema sem criar outro.
 
-## Tecnologias e ferramentas
+## Em destaque · [Raízes do Nordeste](https://github.com/Vitriacorrea/raizes-do-nordeste-qa)
 
-![Java](https://img.shields.io/badge/Java-193B60?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-28527A?style=flat-square)
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-39866A?style=flat-square)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-39866A?style=flat-square)
-![Git](https://img.shields.io/badge/Git-616F80?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-616F80?style=flat-square)
+**Se o pagamento falhar e o cliente tentar de novo, o estoque será descontado duas vezes?**
 
-## Projetos em destaque
+Essa é uma das perguntas que explorei neste laboratório de QA para uma rede fictícia de franquias. No [cenário de repetição](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/CT-04.json), o simulador registra duas falhas, confirma o pedido uma vez e recupera a mesma confirmação quando a transação se repete. O estoque passa de cinco para quatro unidades e permanece em quatro.
 
-| Projeto | Descrição | Tecnologias e competências |
+A suíte de regressão com **Playwright e JavaScript** passou nas **13 verificações locais** de 15/12/2026. Os testes incluem cinco canais de atendimento, quatro larguras de tela, resgate de pontos e revogação de consentimento.
+
+[**Experimentar o checkout**](https://vitriacorrea.github.io/raizes-do-nordeste-qa/) · [Matriz de testes](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/docs/cenarios.md) · [Automação](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/tests/checkout.cjs) · [Resultados](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/regressao.json)
+
+## Outros projetos
+
+| Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [UNILEADS](https://github.com/Vitriacorrea/UNILEADS) | Case de sistema integrado de gestão educacional, CRM, automação e inteligência de dados. Documentação e demonstrações sintéticas. | JavaScript, Apps Script, BI, engenharia de requisitos |
-| [Cofrinho POO](https://github.com/Vitriacorrea/CofrinhoPOO) | Simulação acadêmica de operações com moedas. | Java, programação orientada a objetos |
-| [Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia) | Widget criativo de mensagens diárias com filtros e favoritos, incorporável ao Notion. | HTML, CSS, JavaScript, localStorage |
-| Rede Raízes do Nordeste | Projeto integrador acadêmico com atuação em qualidade de software. Documentação em preparação. | QA, trabalho em equipe |
+| [UNILEADS](https://github.com/Vitriacorrea/UNILEADS) | Organiza dados de atendimento, prioriza tarefas e reúne indicadores de gestão educacional. O portfólio apresenta exemplos com dados sintéticos. | JavaScript, Google Apps Script, Google Sheets |
+| [Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia) | Exibe uma mensagem por dia, permite filtrar temas e salva favoritos no navegador. Pode ser incorporado ao Notion. | HTML, CSS, JavaScript, localStorage |
+| [Cofrinho POO](https://github.com/Vitriacorrea/CofrinhoPOO) | Simula depósitos e retiradas em real, dólar e euro e calcula o saldo convertido em reais. | Java, orientação a objetos |
 
-## Áreas de interesse
+## Ferramentas e interesses
 
-- Desenvolvimento de software e automação.
-- Análise de dados e visualização de indicadores.
-- Qualidade de software e testes.
-- Experiência do usuário e gestão de processos.
+- **Qualidade de software** · Playwright, testes funcionais e de regressão, rastreabilidade e análise de logs.
+- **Desenvolvimento** · JavaScript, Python, Java, HTML, CSS, Git e GitHub.
+- **Processos e dados** · Google Apps Script, Google Sheets, validação de dados e visualização de indicadores.
 
-## Minha abordagem
-
-Entender o problema, organizar requisitos, desenvolver soluções, validar resultados e documentar decisões. Acredito que tecnologia e gestão se complementam na construção de processos mais eficientes.
-
----
-
-*Portfólio em evolução · Brasil*
+Tenho interesse especial em projetos que aproximam desenvolvimento, qualidade e experiência de quem usa o sistema.
