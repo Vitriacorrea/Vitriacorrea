@@ -4,6 +4,11 @@
 
 Sou graduanda em Análise e Desenvolvimento de Sistemas na UNINTER e trabalho na supervisão de operações acadêmicas e comerciais. Meu interesse por tecnologia vem de problemas que encontro no dia a dia, como identificar registros duplicados, organizar filas de atendimento e conferir se uma mudança resolveu o problema sem criar outro.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vitriacorrea/Vitriacorrea/cobrinha/rosa-dark.svg">
+  <img width="100%" alt="Cobrinha rosa percorrendo meu calendário de contribuições no GitHub" src="https://raw.githubusercontent.com/Vitriacorrea/Vitriacorrea/cobrinha/rosa.svg">
+</picture>
+
 ## Em destaque · [Raízes do Nordeste](https://github.com/Vitriacorrea/raizes-do-nordeste-qa)
 
 **Se o pagamento falhar e o cliente tentar de novo, o estoque será descontado duas vezes?**
