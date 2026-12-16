@@ -39,8 +39,7 @@ O projeto utiliza dados sintéticos, protótipo local e pagamento simulado. Os r
 
 ### Explore o projeto
 
-> A versão profissional está em preparação, com acesso privado neste momento. A publicação da demonstração independente está pendente.
-
+- [Demonstração interativa](https://vitriacorrea.github.io/raizes-do-nordeste-portfolio/)
 - [Repositório profissional](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio)
 - [Matriz de testes e rastreabilidade](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/docs/cenarios.md)
 - [Código de automação com Playwright](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/tests/checkout.cjs)
