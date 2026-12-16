@@ -2,11 +2,13 @@
 
 **Qualidade de Software (QA) | Engenharia de Software | Automação de Processos**
 
-Florianópolis – SC, Brasil · Tecnologia em Análise e Desenvolvimento de Sistemas – UNINTER, 5º semestre
+Florianópolis – SC, Brasil
 
-Sou estudante de ADS e atuo na supervisão de operações acadêmicas e comerciais. Meu interesse por tecnologia parte de problemas reais: investigar por que um processo falhou, entender suas regras de negócio e construir soluções que possam ser testadas e acompanhadas.
+**Formação:** Tecnologia em Análise e Desenvolvimento de Sistemas – UNINTER · Grade curricular concluída em dezembro de 2026 · Colação de grau pendente
 
-Desenvolvo projetos com foco em qualidade de software, automação de fluxos, confiabilidade e organização de indicadores. Busco oportunidades de estágio ou nível júnior em QA e Engenharia de Software.
+Concluí a grade curricular de Análise e Desenvolvimento de Sistemas e atuo na supervisão de operações acadêmicas e comerciais. Meu interesse por tecnologia parte de problemas reais: investigar por que um processo falhou, entender suas regras de negócio e construir soluções que possam ser testadas e acompanhadas.
+
+Desenvolvo projetos com foco em qualidade de software, automação de fluxos, confiabilidade e organização de indicadores. Busco oportunidades de nível júnior em Qualidade de Software (QA) e Engenharia de Software.
 
 ## Projeto em destaque — Raízes do Nordeste
 
@@ -15,6 +17,8 @@ Desenvolvo projetos com foco em qualidade de software, automação de fluxos, co
 Se um pagamento falhar e o cliente tentar novamente, como evitar uma cobrança duplicada ou uma segunda baixa de estoque?
 
 Neste projeto multidisciplinar de Qualidade de Software, validei um checkout simulado para uma rede fictícia de franquias, com cinco canais de atendimento: APP, TOTEM, BALCÃO, PICKUP e WEB.
+
+**Avaliação acadêmica:** 98/100 no trabalho final de Projeto: Engenharia de Software, entregue em 15/12/2026 e aprovado em dezembro de 2026.
 
 | Domínio | Escopo das validações |
 | --- | --- |
