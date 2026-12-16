@@ -12,13 +12,13 @@ Desenvolvo projetos com foco em qualidade de software, automação de fluxos, co
 
 ## Projeto em destaque — Raízes do Nordeste
 
-**[Raízes do Nordeste — QA de checkout multicanal](https://github.com/Vitriacorrea/raizes-do-nordeste-qa)**
+**[Raízes do Nordeste — QA de checkout multicanal](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio)**
 
 Se um pagamento falhar e o cliente tentar novamente, como evitar uma cobrança duplicada ou uma segunda baixa de estoque?
 
-Neste projeto multidisciplinar de Qualidade de Software, validei um checkout simulado para uma rede fictícia de franquias, com cinco canais de atendimento: APP, TOTEM, BALCÃO, PICKUP e WEB.
+Projeto de QA aplicado a um checkout simulado de uma rede fictícia de franquias, com cinco canais de atendimento: APP, TOTEM, BALCÃO, PICKUP e WEB. A versão de portfólio deriva do projeto acadêmico original e mantém os registros de validação já documentados.
 
-**Avaliação acadêmica:** 98/100 no trabalho final de Projeto: Engenharia de Software, entregue em 15/12/2026 e aprovado em dezembro de 2026.
+**Avaliação da versão acadêmica original:** 98/100 no trabalho final de Projeto: Engenharia de Software, entregue em 15/12/2026 e aprovado em dezembro de 2026.
 
 | Domínio | Escopo das validações |
 | --- | --- |
@@ -39,11 +39,13 @@ O projeto utiliza dados sintéticos, protótipo local e pagamento simulado. Os r
 
 ### Explore o projeto
 
-- [Demonstração interativa](https://vitriacorrea.github.io/raizes-do-nordeste-qa/)
-- [Matriz de testes e rastreabilidade](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/docs/cenarios.md)
-- [Código de automação com Playwright](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/tests/checkout.cjs)
-- [Resultado da execução de 07/12](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/resultado-testes.json) · [Regressão de 15/12](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/regressao.json)
-- [Log do cenário de idempotência CT-04](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/main/evidencias/2026-12-15/CT-04.json) · [Evidências e capturas](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/tree/main/evidencias/2026-12-15)
+> A versão profissional está em preparação, com acesso privado neste momento. A publicação da demonstração independente está pendente.
+
+- [Repositório profissional](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio)
+- [Matriz de testes e rastreabilidade](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/docs/cenarios.md)
+- [Código de automação com Playwright](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/tests/checkout.cjs)
+- [Resultado da execução de 07/12](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/evidencias/resultado-testes.json) · [Regressão de 15/12](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/evidencias/2026-12-15/regressao.json)
+- [Log do cenário de idempotência CT-04](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/blob/main/evidencias/2026-12-15/CT-04.json) · [Evidências e capturas](https://github.com/Vitriacorrea/raizes-do-nordeste-portfolio/tree/main/evidencias/2026-12-15)
 
 ## Outros projetos
 
