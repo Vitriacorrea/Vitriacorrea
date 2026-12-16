@@ -10,7 +10,7 @@ Concluí a grade de Análise e Desenvolvimento de Sistemas da UNINTER em dezembr
 
 Como priorizar atendimentos quando uma pessoa pode ter mais de uma matrícula? No UNILEADS, essa pergunta orienta a definição do vínculo usado na conciliação, as regras das filas e os critérios de teste. O estudo de caso documenta o trabalho com Google Sheets e Apps Script, incluindo validação de dados, indicadores e reversão de lotes em homologação.
 
-[Estudo de caso](https://github.com/Vitriacorrea/UNILEADS/blob/main/docs/case-portfolio.md) · [Demonstração com dados sintéticos](https://github.com/Vitriacorrea/UNILEADS/blob/main/examples/demo-s16.html) · [Registros de homologação](https://github.com/Vitriacorrea/UNILEADS/blob/main/docs/testes-e-homologacao.md)
+[Estudo de caso](https://github.com/Vitriacorrea/unileads/blob/main/docs/case-portfolio.md) · [Demonstração com dados sintéticos](https://github.com/Vitriacorrea/unileads/blob/main/examples/demo-s16.html) · [Registros de homologação](https://github.com/Vitriacorrea/unileads/blob/main/docs/testes-e-homologacao.md)
 
 ## Raízes do Nordeste
 
@@ -23,6 +23,6 @@ Laboratório de QA de um checkout em cinco canais. Um dos cenários verifica se 
 | Projeto | O que explorar |
 | --- | --- |
 | [Cartinha do Dia](https://github.com/Vitriacorrea/cartinha-do-dia) | Seleção diária de mensagens, filtros e favoritos no navegador com JavaScript. |
-| [Cofrinho em Java](https://github.com/Vitriacorrea/CofrinhoPOO) | Classes de moedas, operações sobre uma coleção e conversão de valores em um exercício de orientação a objetos. |
+| [Cofrinho em Java](https://github.com/Vitriacorrea/cofrinho-java) | Classes de moedas, operações sobre uma coleção e conversão de valores em um exercício de orientação a objetos. |
 
 Também uso o Notion para organizar informações em bases relacionadas, criar fórmulas e montar visualizações de acompanhamento.
