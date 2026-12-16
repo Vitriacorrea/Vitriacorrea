@@ -10,7 +10,7 @@ Concluí a grade de Análise e Desenvolvimento de Sistemas da UNINTER em dezembr
 
 Como priorizar atendimentos quando uma pessoa pode ter mais de uma matrícula? No UNILEADS, essa pergunta orienta a definição do vínculo usado na conciliação, as regras das filas e os critérios de teste. O estudo de caso documenta o trabalho com Google Sheets e Apps Script, incluindo validação de dados, indicadores e reversão de lotes em homologação.
 
-[Estudo de caso](https://github.com/Vitriacorrea/unileads/blob/main/docs/case-portfolio.md) · [Demonstração com dados sintéticos](https://github.com/Vitriacorrea/unileads/blob/main/examples/demo-s16.html) · [Registros de homologação](https://github.com/Vitriacorrea/unileads/blob/main/docs/testes-e-homologacao.md)
+[Estudo de caso](https://github.com/Vitriacorrea/unileads/blob/main/docs/case-portfolio.md) · [Demonstração com dados sintéticos](https://vitriacorrea.github.io/unileads/) · [Registros de homologação](https://github.com/Vitriacorrea/unileads/blob/main/docs/testes-e-homologacao.md)
 
 ## Raízes do Nordeste
 
